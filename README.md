@@ -22,7 +22,7 @@ This repository documents my hands-on learning, authorized security labs, techni
 
 | Project           | Description                                                     | Status      |
 | ----------------- | --------------------------------------------------------------- | ----------- |
-| Nmap Labs         | Network discovery and port scanning in authorized environments  | In progress |
+| system network/Nmap Labs | Network discovery and port scanning in authorized environments  | In progress |
 | Wireshark Labs    | Network traffic analysis                                        | Planned     |
 | Web Security Labs | Practice using OWASP Juice Shop and Burp Suite                  | Planned     |
 | Sentinel IDS      | Python-based network monitoring and intrusion detection project | Planned     |
